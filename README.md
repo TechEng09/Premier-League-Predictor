@@ -20,7 +20,7 @@ This project predicts final position in the English Premier League based on hist
 ## How to Run
 1. Clone the repository:  
    ```bash
-   git clone https://github.com/YourUsername/premier-league-predictor.git
+   git clone https://github.com/TechEng09/premier-league-predictor.git
 
 2. Install dependencies:
 pip install -r requirements.txt
